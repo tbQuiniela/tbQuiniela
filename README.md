@@ -48,7 +48,20 @@ TenisMID nace en **Mérida, Yucatán** para que los jugadores de tenis encuentre
 
 ## 📸 Capturas
 
-<!-- Capturas de pantalla: se agregan aquí -->
+<table>
+  <tr>
+    <td align="center"><img src="img/capturas/01-clasificacion.webp" width="220" alt="Clasificación del club"><br><sub><b>Clasificación del club</b></sub></td>
+    <td align="center"><img src="img/capturas/02-partidos.webp" width="220" alt="Partidos programados"><br><sub><b>Partidos programados</b></sub></td>
+    <td align="center"><img src="img/capturas/03-torneos.webp" width="220" alt="Torneos en curso"><br><sub><b>Torneos en curso</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="img/capturas/04-torneo-detalle.webp" width="220" alt="Formato del torneo"><br><sub><b>Formato del torneo</b></sub></td>
+    <td align="center"><img src="img/capturas/05-perfil.webp" width="220" alt="Perfil del jugador"><br><sub><b>Perfil del jugador</b></sub></td>
+    <td align="center"><img src="img/capturas/06-iniciar-sesion.webp" width="220" alt="Inicio de sesión"><br><sub><b>Inicio de sesión</b></sub></td>
+  </tr>
+</table>
+
+<sub>Las fotos y nombres de los jugadores aparecen difuminados por privacidad.</sub>
 
 ## 🛠️ Tecnología
 
